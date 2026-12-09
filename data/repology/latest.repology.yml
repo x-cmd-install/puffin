@@ -76,6 +76,17 @@
     - smol.ivan97@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: puffin
+  visiblename: puffin
+  version: 2.1.5
+  origversion: null
+  status: newest
+  summary: Beautiful terminal dashboard for hledger
+  maintainers:
+    - smol.ivan97@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: puffin
   visiblename: puffin
