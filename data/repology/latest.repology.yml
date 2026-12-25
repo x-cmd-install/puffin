@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: puffin-bin
+  binname: puffin-bin
+  visiblename: puffin-bin
+  version: 2.1.5
+  origversion: 2.1.5-1
+  status: newest
+  summary: TUI for hledger to manage personal finances
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: puffin
   binname: puffin
@@ -98,3 +110,13 @@
     - smol.ivan97@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: puffin
+  binname: puffin
+  visiblename: puffin
+  version: 2.1.5
+  origversion: 2.1.5-1
+  status: newest
+  summary: TUI for hledger to manage personal finances
+  maintainers:
+    - alerque@aur
